@@ -1,0 +1,13 @@
+[project]
+name = "enlipreco-backend"
+version = "0.1.0"
+description = "Visual-only English speech recognition service"
+requires-python = ">=3.10,<3.13"
+dependencies = ["fastapi>=0.115,<1", "uvicorn[standard]>=0.34,<1"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
